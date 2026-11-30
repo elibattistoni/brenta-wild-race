@@ -64,6 +64,8 @@ const AboutPage = () => {
                 <ParagraphText>
                   <a
                     href="https://www.trifogliovaldinon.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={classes.link}
                   >
                     <HighlightedText text="B&B Al Trifoglio" />
@@ -75,6 +77,8 @@ const AboutPage = () => {
                 <ParagraphText>
                   <a
                     href="https://www.airbnb.it/rooms/4636190?source_impression_id=p3_1709671572_gB%2BPVW68fdxsCn5k"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={classes.link}
                   >
                     <HighlightedText text="Agrihouse" />
@@ -86,6 +90,8 @@ const AboutPage = () => {
                 <ParagraphText>
                   <a
                     href="https://www.beblacasadelsoletrentino.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={classes.link}
                   >
                     <HighlightedText text="B&B Casa del sole" />
@@ -97,6 +103,8 @@ const AboutPage = () => {
                 <ParagraphText>
                   <a
                     href="http://www.casadellefate.it/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={classes.link}
                   >
                     <HighlightedText text="B&B Casa delle Fate" />
@@ -108,6 +116,8 @@ const AboutPage = () => {
                 <ParagraphText>
                   <a
                     href="https://www.goldenpause.it/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={classes.link}
                   >
                     <HighlightedText text="Agritur Golden Pause" />

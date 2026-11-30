@@ -18,9 +18,14 @@ Needs Node 24 (see `.nvmrc`; `nvm use` picks it up).
 
 ```bash
 npm ci --ignore-scripts                  # install exactly what the lockfile says
+brew install gitleaks                    # macOS; other systems: see the gitleaks docs
 git config core.hooksPath .githooks      # once per clone: secret check before each commit
 npm run dev                              # dev server on http://localhost:5173
 ```
+
+The pre-commit secret check needs `gitleaks`: without it, the hook only
+prints a warning and lets the commit through. The **Secrets (gitleaks)** check
+on pull requests runs either way.
 
 | Command | What it does |
 |---|---|

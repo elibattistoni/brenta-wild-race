@@ -35,6 +35,7 @@ export const paths = {
       2019: { link: "/edizioni/2019", title: "2019" },
       2024: { link: "/edizioni/2024", title: "2024" },
       2025: { link: "/edizioni/2025", title: "2025" },
+      2026: { link: "/edizioni/2026", title: "2026" },
     },
   },
   sponsor: { link: "/sponsor", title: "Sponsor" },

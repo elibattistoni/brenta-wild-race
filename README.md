@@ -44,9 +44,14 @@ a reason and an expiry date, are in `osv-scanner.toml`.
 
 ## Adding a new race edition
 
-1. Add the year to `paths.edizioni.children` in `src/utils/paths.js`.
-2. Handle the year in `src/pages/editions/EditionDetailsPage.jsx`.
-3. Put the new GPX track in `public/` and update its path in
+A year is listed in three places; update all of them:
+
+1. Add the year to `paths.edizioni.children` in `src/utils/paths.js` (this
+   list builds the footer links).
+2. Add a link to the year in `src/pages/editions/EditionsHomePage.jsx` (the
+   Edizioni page).
+3. Handle the year in `src/pages/editions/EditionDetailsPage.jsx`.
+4. Put the new GPX track in `public/` and update its path in
    `src/pages/trail/TrailPathVariantsPage.jsx`.
 
 ## Security
